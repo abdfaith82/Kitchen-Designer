@@ -1,0 +1,22 @@
+# Build outputs
+build/
+app/build/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle
+.gradle/
+.kotlin/
+
+# Local machine files
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store

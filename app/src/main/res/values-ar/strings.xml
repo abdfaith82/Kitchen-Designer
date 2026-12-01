@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصمم المطبخ</string>
+    <string name="dark_theme">داكن</string>
+
+    <string name="tab_room">الغرفة</string>
+    <string name="tab_catalog">الكتالوج</string>
+    <string name="tab_plan">المخطط</string>
+    <string name="tab_finishes">التشطيبات</string>
+    <string name="tab_preview">معاينة</string>
+    <string name="tab_cost">التكلفة</string>
+    <string name="tab_projects">المشاريع</string>
+
+    <string name="room_title">مقاس الغرفة</string>
+    <string name="room_width_m">العرض (م)</string>
+    <string name="room_width_ft">العرض (قدم)</string>
+    <string name="room_depth_m">العمق (م)</string>
+    <string name="room_depth_ft">العمق (قدم)</string>
+    <string name="room_hint">الحجم المسموح من 1 إلى 30 متراً (من 3 إلى 98 قدماً).</string>
+    <string name="room_summary">الغرفة: %1$s في %2$s</string>
+    <string name="room_apply">تطبيق المقاس</string>
+    <string name="unit_metric">متري</string>
+    <string name="unit_imperial">إمبريالي</string>
+    <string name="unit_m">م</string>
+    <string name="unit_ft">قدم</string>
+    <string name="unit_in">بوصة</string>
+
+    <string name="catalog_title">الخزائن والأجهزة</string>
+    <string name="catalog_size">المقاس: %1$s × %2$s × %3$s (عرض × عمق × ارتفاع)</string>
+    <string name="catalog_price">السعر التقديري: %1$s</string>
+    <string name="add_to_plan">أضف إلى المخطط</string>
+    <string name="kind_base_cabinet">خزانة أرضية</string>
+    <string name="kind_wall_cabinet">خزانة علوية</string>
+    <string name="kind_tall_cabinet">خزانة طويلة</string>
+    <string name="kind_sink">حوض</string>
+    <string name="kind_stove">موقد</string>
+    <string name="kind_dishwasher">غسالة صحون</string>
+    <string name="kind_fridge">ثلاجة</string>
+    <string name="kind_island">جزيرة مطبخ</string>
+
+    <string name="plan_hint">أضف عناصر من تبويب الكتالوج ثم اسحبها هنا. اضغط على العنصر لتحديده.</string>
+    <string name="plan_selected">المحدد: %1$s، %2$s في %3$s</string>
+    <string name="plan_rotate">تدوير</string>
+    <string name="plan_delete">حذف</string>
+
+    <string name="finishes_title">التشطيبات</string>
+    <string name="finish_cabinet">لون الخزائن</string>
+    <string name="finish_counter">سطح الطاولة</string>
+    <string name="finish_floor">الأرضية</string>
+    <string name="finish_wall">الجدار</string>
+    <string name="preview_note">معاينة ثلاثية مبسطة بألوان مسطحة، وليست عرضاً واقعياً.</string>
+
+    <string name="cost_title">تقدير التكلفة</string>
+    <string name="cost_rate">سعر الصرف: 1 دولار = كم %1$s</string>
+    <string name="cost_cabinets">الخزائن والأجهزة</string>
+    <string name="cost_counters">أسطح الطاولات</string>
+    <string name="cost_floor">الأرضية</string>
+    <string name="cost_walls">الجدران</string>
+    <string name="cost_total">الإجمالي</string>
+    <string name="cost_note">أسعار تقريبية بالدولار الأمريكي وليست عروض سعر. أدخل سعر الصرف الخاص بك وتحقق من الأسعار لدى الموردين المحليين.</string>
+
+    <string name="projects_title">حفظ وفتح</string>
+    <string name="projects_name">اسم المشروع</string>
+    <string name="projects_save">حفظ</string>
+    <string name="projects_load">فتح</string>
+    <string name="projects_new">مشروع جديد</string>
+    <string name="projects_saved">المشاريع المحفوظة</string>
+    <string name="projects_none">لا توجد مشاريع محفوظة بعد.</string>
+    <string name="notice_saved">تم حفظ المشروع.</string>
+    <string name="notice_save_failed">تعذر حفظ المشروع.</string>
+    <string name="notice_loaded">تم فتح المشروع.</string>
+    <string name="notice_load_failed">تعذر فتح هذا المشروع.</string>
+    <string name="notice_new">بدأ مشروع جديد.</string>
+</resources>

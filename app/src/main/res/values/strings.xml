@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitchen Designer</string>
+    <string name="dark_theme">Dark</string>
+
+    <string name="tab_room">Room</string>
+    <string name="tab_catalog">Catalog</string>
+    <string name="tab_plan">Plan</string>
+    <string name="tab_finishes">Finishes</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_cost">Cost</string>
+    <string name="tab_projects">Projects</string>
+
+    <string name="room_title">Room size</string>
+    <string name="room_width_m">Width (m)</string>
+    <string name="room_width_ft">Width (ft)</string>
+    <string name="room_depth_m">Depth (m)</string>
+    <string name="room_depth_ft">Depth (ft)</string>
+    <string name="room_hint">Allowed size: 1 to 30 meters (3 to 98 feet).</string>
+    <string name="room_summary">Room: %1$s by %2$s</string>
+    <string name="room_apply">Apply size</string>
+    <string name="unit_metric">Metric</string>
+    <string name="unit_imperial">Imperial</string>
+    <string name="unit_m">m</string>
+    <string name="unit_ft">ft</string>
+    <string name="unit_in">in</string>
+
+    <string name="catalog_title">Cabinets and appliances</string>
+    <string name="catalog_size">Size: %1$s × %2$s × %3$s (width × depth × height)</string>
+    <string name="catalog_price">Estimated price: %1$s</string>
+    <string name="add_to_plan">Add to plan</string>
+    <string name="kind_base_cabinet">Base cabinet</string>
+    <string name="kind_wall_cabinet">Wall cabinet</string>
+    <string name="kind_tall_cabinet">Tall cabinet</string>
+    <string name="kind_sink">Sink</string>
+    <string name="kind_stove">Stove</string>
+    <string name="kind_dishwasher">Dishwasher</string>
+    <string name="kind_fridge">Fridge</string>
+    <string name="kind_island">Island</string>
+
+    <string name="plan_hint">Add items from the Catalog tab, then drag them here. Tap an item to select it.</string>
+    <string name="plan_selected">Selected: %1$s, %2$s by %3$s</string>
+    <string name="plan_rotate">Rotate</string>
+    <string name="plan_delete">Delete</string>
+
+    <string name="finishes_title">Finishes</string>
+    <string name="finish_cabinet">Cabinet color</string>
+    <string name="finish_counter">Countertop</string>
+    <string name="finish_floor">Floor</string>
+    <string name="finish_wall">Wall</string>
+    <string name="preview_note">Simplified 3D preview with flat colors. It is not a realistic rendering.</string>
+
+    <string name="cost_title">Cost estimate</string>
+    <string name="cost_rate">Rate: 1 USD in %1$s</string>
+    <string name="cost_cabinets">Cabinets and appliances</string>
+    <string name="cost_counters">Countertops</string>
+    <string name="cost_floor">Floor</string>
+    <string name="cost_walls">Walls</string>
+    <string name="cost_total">Total</string>
+    <string name="cost_note">Rough placeholder prices in US dollars, not quotes. Enter your own exchange rate and check real prices with local suppliers.</string>
+
+    <string name="projects_title">Save and load</string>
+    <string name="projects_name">Project name</string>
+    <string name="projects_save">Save</string>
+    <string name="projects_load">Open</string>
+    <string name="projects_new">New project</string>
+    <string name="projects_saved">Saved projects</string>
+    <string name="projects_none">No saved projects yet.</string>
+    <string name="notice_saved">Project saved.</string>
+    <string name="notice_save_failed">Could not save the project.</string>
+    <string name="notice_loaded">Project loaded.</string>
+    <string name="notice_load_failed">Could not load that project.</string>
+    <string name="notice_new">New project started.</string>
+</resources>
