@@ -12,7 +12,7 @@ A native Android app (Kotlin, Jetpack Compose) for planning a kitchen: set the r
 - 2D floor plan: drag items, snap to 50 mm, rotate, delete
 - Catalog: base, wall and tall cabinets, sink, stove, dishwasher, fridge, island, with sizes and placeholder prices
 - Finishes: cabinet, countertop, floor and wall colours, shown live in the 3D preview
-- 3D preview with Google Filament 1.81.0 (PBR renderer), built from the plan:
+- 3D preview with Google Filament 1.75.0 (PBR renderer), built from the plan:
   - Procedural geometry: cabinets with doors and handles, countertops, island, sink, hob and hood, oven, dishwasher, fridge, walls, floor and a window. The room is a cutaway with no front walls or ceiling.
   - Procedural materials: generated noise textures for paint, wood, stone, tile and concrete, with metal, black gloss and glass values. No copyrighted images or 3D models are used.
   - Sun light with shadows and image-based ambient light; day and night modes (night adds pendant lights over the islands)

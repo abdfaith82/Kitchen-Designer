@@ -482,18 +482,16 @@ class KitchenRenderer(appContext: Context) : UiHelper.RendererCallback {
 
     private fun addSun(eng: Engine, sc: Scene, dir: Vec3, color: FloatArray, lux: Float) {
         val e = EntityManager.get().create()
+        val opts = LightManager.ShadowOptions()
+        opts.shadowCascades = 1
         LightManager.Builder(LightManager.Type.SUN)
             .color(color[0], color[1], color[2])
             .intensity(lux)
             .direction(dir.x, dir.y, dir.z)
             .castShadows(true)
+            .shadowOptions(opts)
             .sunAngularRadius(0.5f)
             .build(eng, e)
-        val lm = eng.getLightManager()
-        val opts = LightManager.ShadowOptions()
-        opts.mapSize = 2048
-        opts.shadowCascades = 1
-        lm.setShadowOptions(lm.getInstance(e), opts)
         sc.addEntity(e)
         entities.add(e)
     }

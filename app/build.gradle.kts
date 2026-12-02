@@ -6,8 +6,7 @@ plugins {
 
 android {
     namespace = "com.kitchendesigner"
-    // Filament 1.81 needs API 37; the SDK package is android-37.0 (sdkmanager name).
-    compileSdkVersion("android-37.0")
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.kitchendesigner"
@@ -34,7 +33,7 @@ android {
 }
 
 dependencies {
-    implementation("com.google.android.filament:filament-android:1.81.0")
+    implementation("com.google.android.filament:filament-android:1.75.0")
     implementation("androidx.core:core-ktx:1.13.1")
     implementation(platform("androidx.compose:compose-bom:2024.09.02"))
     implementation("androidx.compose.ui:ui")
