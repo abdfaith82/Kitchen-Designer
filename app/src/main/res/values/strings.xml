@@ -48,7 +48,21 @@
     <string name="finish_counter">Countertop</string>
     <string name="finish_floor">Floor</string>
     <string name="finish_wall">Wall</string>
-    <string name="preview_note">Simplified 3D preview with flat colors. It is not a realistic rendering.</string>
+    <string name="preview_note">Approximate 3D view with procedural materials and simple lighting. Colours and shadows are not a photo-real rendering.</string>
+    <string name="preview_day">Day</string>
+    <string name="preview_night">Night</string>
+    <string name="preview_orbit">Orbit</string>
+    <string name="preview_walk">Walk</string>
+    <string name="preview_shot">Save image</string>
+    <string name="preview_share_title">Share image</string>
+    <string name="preview_unsupported">This device cannot show the 3D view. Use the Finishes and Plan tabs instead.</string>
+    <string name="preview_move_forward">Forward</string>
+    <string name="preview_move_back">Back</string>
+    <string name="preview_move_left">Left</string>
+    <string name="preview_move_right">Right</string>
+    <string name="preview_hint">Drag to turn, pinch to zoom. In walk mode, drag to look around.</string>
+    <string name="preview_shot_failed">Could not save the image.</string>
+    <string name="finishes_note">Changes show at once in the Preview tab.</string>
 
     <string name="cost_title">Cost estimate</string>
     <string name="cost_rate">Rate: 1 USD in %1$s</string>

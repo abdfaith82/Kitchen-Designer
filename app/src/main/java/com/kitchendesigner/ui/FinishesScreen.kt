@@ -51,7 +51,7 @@ fun FinishesScreen(vm: EditorViewModel) {
         }
 
         Text(
-            stringResource(R.string.preview_note),
+            stringResource(R.string.finishes_note),
             style = MaterialTheme.typography.bodySmall,
         )
     }

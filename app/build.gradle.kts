@@ -33,6 +33,8 @@ android {
 }
 
 dependencies {
+    implementation("com.google.android.filament:filament-android:1.81.0")
+    implementation("androidx.core:core-ktx:1.13.1")
     implementation(platform("androidx.compose:compose-bom:2024.09.02"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")

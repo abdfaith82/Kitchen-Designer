@@ -48,7 +48,21 @@
     <string name="finish_counter">سطح الطاولة</string>
     <string name="finish_floor">الأرضية</string>
     <string name="finish_wall">الجدار</string>
-    <string name="preview_note">معاينة ثلاثية مبسطة بألوان مسطحة، وليست عرضاً واقعياً.</string>
+    <string name="preview_note">عرض ثلاثي تقريبي بخامات إجرائية وإضاءة مبسطة. الألوان والظلال تقريبية وليست صورة واقعية.</string>
+    <string name="preview_day">نهار</string>
+    <string name="preview_night">ليل</string>
+    <string name="preview_orbit">تدوير حول المطبخ</string>
+    <string name="preview_walk">التجول داخل المطبخ</string>
+    <string name="preview_shot">حفظ صورة</string>
+    <string name="preview_share_title">مشاركة الصورة</string>
+    <string name="preview_unsupported">هذا الجهاز لا يدعم العرض ثلاثي الأبعاد. يمكنك استخدام تبويب التشطيبات والمخطط.</string>
+    <string name="preview_move_forward">للأمام</string>
+    <string name="preview_move_back">للخلف</string>
+    <string name="preview_move_left">يسار</string>
+    <string name="preview_move_right">يمين</string>
+    <string name="preview_hint">اسحب للتدوير، وقرّب بإصبعين للتكبير. في وضع التجول اسحب لتنظر حولك.</string>
+    <string name="preview_shot_failed">تعذر حفظ الصورة.</string>
+    <string name="finishes_note">التغييرات تظهر فوراً في تبويب المعاينة.</string>
 
     <string name="cost_title">تقدير التكلفة</string>
     <string name="cost_rate">سعر الصرف: 1 دولار = كم %1$s</string>
