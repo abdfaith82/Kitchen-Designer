@@ -79,10 +79,11 @@ class KitchenRenderer(appContext: Context) : UiHelper.RendererCallback {
 
     private var litMaterial: Material? = null
     private var unlitMaterial: Material? = null
-    private val sampler = TextureSampler(TextureSampler.MinFilter.LINEAR, TextureSampler.MagFilter.LINEAR).apply {
-        setWrapModeS(TextureSampler.WrapMode.REPEAT)
-        setWrapModeT(TextureSampler.WrapMode.REPEAT)
-    }
+    private val sampler = TextureSampler(
+        TextureSampler.MinFilter.LINEAR,
+        TextureSampler.MagFilter.LINEAR,
+        TextureSampler.WrapMode.REPEAT,
+    )
 
     private val textures = HashMap<SurfaceKind, Texture>()
     private val instances = ArrayList<MaterialInstance>()
@@ -325,9 +326,9 @@ class KitchenRenderer(appContext: Context) : UiHelper.RendererCallback {
             eye = target + offset * orbitRadius.toFloat()
         }
         cam.lookAt(
-            doubleArrayOf(eye.x.toDouble(), eye.y.toDouble(), eye.z.toDouble()),
-            doubleArrayOf(target.x.toDouble(), target.y.toDouble(), target.z.toDouble()),
-            doubleArrayOf(0.0, 1.0, 0.0),
+            eye.x.toDouble(), eye.y.toDouble(), eye.z.toDouble(),
+            target.x.toDouble(), target.y.toDouble(), target.z.toDouble(),
+            0.0, 1.0, 0.0,
         )
     }
 
