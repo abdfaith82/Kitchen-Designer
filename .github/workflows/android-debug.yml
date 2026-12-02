@@ -2,7 +2,7 @@ name: Android debug build
 
 on:
   push:
-    branches: [main]
+    branches: [main, realistic-3d]
   pull_request:
   workflow_dispatch:
 
@@ -27,7 +27,7 @@ jobs:
       - name: Install Android platform 37
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" > /dev/null
 
       - name: Build debug APK
         run: gradle :app:assembleDebug --no-daemon
