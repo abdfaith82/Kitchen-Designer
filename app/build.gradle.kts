@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "com.kitchendesigner"
-    compileSdk = 37
+    // Filament 1.81 needs API 37; the SDK package is android-37.0 (sdkmanager name).
+    compileSdkVersion("android-37.0")
 
     defaultConfig {
         applicationId = "com.kitchendesigner"

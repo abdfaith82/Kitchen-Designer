@@ -28,8 +28,6 @@ jobs:
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" > /dev/null
-          # Gradle looks for compileSdk 37 under platforms/android-37, so link the 37.0 install there.
-          ln -sfn "$ANDROID_HOME/platforms/android-37.0" "$ANDROID_HOME/platforms/android-37"
           ls -la "$ANDROID_HOME/platforms/"
 
       - name: Build debug APK
